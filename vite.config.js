@@ -6,7 +6,6 @@ import tailwindcss from '@tailwindcss/vite'
 import { createRequire } from 'module';
 
 const require = createRequire(import.meta.url);
-
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 
 // https://vite.dev/config/
